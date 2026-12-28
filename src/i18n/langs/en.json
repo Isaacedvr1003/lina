@@ -4467,7 +4467,11 @@
     "FontSize": "Font size",
     "Width": "Watermark width",
     "Height": "Watermark height",
-    "Rotation": "Rotation"
+    "Rotation": "Rotation",
+    "AuthorizationExpiry": "Authorization expiry reminder",
+    "AuthorizationExpiryHelp": "Show an unclosable countdown at the top of the Luna workspace when the current authorization expires within this many minutes; 0 disables it",
+    "AuthorizationExpiryWarning": "Remind before (minute)",
+    "AuthorizationExpiryWarningHelp": "Start the reminder this many minutes before the authorization expires; set to 0 to disable it"
   },
   "SecurityLoginSessionLayout": {
     "Title": "Login sessions & screen lock",
